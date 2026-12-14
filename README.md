@@ -1,10 +1,8 @@
-# Hi, hello
+# I am not on The Internet
 
-I'm a web developer, international speaker, tech educator and entertainer. I have a weird newsletter and I make stuff on The Internet. Currently working as a Staff Engineer.
+I'm a web developer and retired international speaker, tech educator and entertainer. I used to have a cool weird newsletter and I often made stuff on The Internet. Currently working as a Staff Engineer at [REDACTED].
 
-[Things on my desk](https://whitep4nth3r.com/uses/)
-
-[Subscribe to the Weird Wide Web Hole Newsletter](https://buttondown.email/weirdwidewebhole)
+[The Weird Wide Web Hole is closed](https://buttondown.email/weirdwidewebhole)
 
 ## Latest articles on [my blog](https://whitep4nth3r.com)
 
